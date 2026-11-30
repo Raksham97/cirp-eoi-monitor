@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T11:59:51.046332+00:00",
+    "generated_at": "2026-11-30T16:04:14.132340+00:00",
     "window": {
       "future_days": 30,
       "recently_closed_days": 10
     },
     "latest_run": {
       "status": "success",
-      "started_at": "2026-11-30T11:57:23.365201",
-      "finished_at": "2026-11-30T11:59:48.447203",
+      "started_at": "2026-11-30T16:01:26.635748",
+      "finished_at": "2026-11-30T16:04:11.131071",
       "pages_fetched": 200,
       "rows_seen": 4000,
-      "new_notices": 21,
+      "new_notices": 0,
       "errors": 0,
       "total_records_reported": 4000
     },
@@ -39,7 +39,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/36b988e0062ee3d1758c3ce9231d10bd.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-16T09:57:27.174179",
-      "last_seen_at": "2026-11-30T11:57:26.187636",
+      "last_seen_at": "2026-11-30T16:01:29.782499",
       "pdf_sha256": null
     },
     {
@@ -61,7 +61,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/0edbbffd4203e8048c5b498b51721f81.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-17T21:08:33.930825",
-      "last_seen_at": "2026-11-30T11:57:25.503814",
+      "last_seen_at": "2026-11-30T16:01:29.073990",
       "pdf_sha256": null
     },
     {
@@ -83,7 +83,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/9b3a01d8d8333e4cff09334e7273765c.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-18T20:45:28.752259",
-      "last_seen_at": "2026-11-30T11:57:25.504662",
+      "last_seen_at": "2026-11-30T16:01:29.075129",
       "pdf_sha256": null
     },
     {
@@ -105,7 +105,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/5dd87fb3a14a8d876905101e27a08380.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.205699",
-      "last_seen_at": "2026-11-30T11:57:25.502938",
+      "last_seen_at": "2026-11-30T16:01:29.072873",
       "pdf_sha256": null
     },
     {
@@ -127,7 +127,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/df7498c1b69df5052c448e9f9c550f48.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.207534",
-      "last_seen_at": "2026-11-30T11:57:25.506284",
+      "last_seen_at": "2026-11-30T16:01:29.077513",
       "pdf_sha256": null
     },
     {
@@ -149,7 +149,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/171938ec63a915d4bbaec55a4fc22300.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.209615",
-      "last_seen_at": "2026-11-30T11:57:25.505473",
+      "last_seen_at": "2026-11-30T16:01:29.076226",
       "pdf_sha256": null
     },
     {
@@ -171,7 +171,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/5482b52600c486dfed344e2e0b6a4f9b.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.203714",
-      "last_seen_at": "2026-11-30T11:57:25.502067",
+      "last_seen_at": "2026-11-30T16:01:29.071719",
       "pdf_sha256": null
     },
     {
@@ -193,7 +193,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/9e41a9ea278dab045a23c222008f604e.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-20T10:13:57.705794",
-      "last_seen_at": "2026-11-30T11:57:25.501176",
+      "last_seen_at": "2026-11-30T16:01:29.070625",
       "pdf_sha256": null
     },
     {
@@ -215,7 +215,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/d035604030155001067a005eafd54c40.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans?page=2",
       "first_seen_at": "2026-11-30T11:57:25.500300",
-      "last_seen_at": "2026-11-30T11:57:25.500301",
+      "last_seen_at": "2026-11-30T16:01:29.069522",
       "pdf_sha256": null
     },
     {
@@ -237,7 +237,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-23-113122-7fxym-77489d7cbc653b5f7e7085e218bec5f4.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.908418",
-      "last_seen_at": "2026-11-30T11:57:25.498535",
+      "last_seen_at": "2026-11-30T16:01:29.068396",
       "pdf_sha256": null
     },
     {
@@ -259,7 +259,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-21-163539-2v5n1-af14b6c8924cb194a7516f7bc6850b73.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.899168",
-      "last_seen_at": "2026-11-30T11:57:25.486697",
+      "last_seen_at": "2026-11-30T16:01:29.059416",
       "pdf_sha256": null
     },
     {
@@ -281,7 +281,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/1c3078c41cd105423647fc44a67d778a.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.901708",
-      "last_seen_at": "2026-11-30T11:57:25.488423",
+      "last_seen_at": "2026-11-30T16:01:29.061681",
       "pdf_sha256": null
     },
     {
@@ -303,7 +303,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/33204cbc689f640a0e676fd10923bf3a.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans?page=2",
       "first_seen_at": "2026-11-30T11:57:25.494993",
-      "last_seen_at": "2026-11-30T11:57:25.494994",
+      "last_seen_at": "2026-11-30T16:01:29.065066",
       "pdf_sha256": null
     },
     {
@@ -325,7 +325,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/f06762a28f9b60e3fdab2ae2c30aba3b.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans?page=2",
       "first_seen_at": "2026-11-30T11:57:25.496676",
-      "last_seen_at": "2026-11-30T11:57:25.496677",
+      "last_seen_at": "2026-11-30T16:01:29.066204",
       "pdf_sha256": null
     },
     {
@@ -347,7 +347,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-21-123639-ivpzf-2eb62e4721ec9e978eea4f9739ebb4af.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.896560",
-      "last_seen_at": "2026-11-30T11:57:25.483548",
+      "last_seen_at": "2026-11-30T16:01:29.057141",
       "pdf_sha256": null
     },
     {
@@ -369,7 +369,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-23-181439-yrf1h-341bdde9e484d194f7010166417fb2ab.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans?page=2",
       "first_seen_at": "2026-11-30T11:57:25.485766",
-      "last_seen_at": "2026-11-30T11:57:25.485767",
+      "last_seen_at": "2026-11-30T16:01:29.058276",
       "pdf_sha256": null
     },
     {
@@ -391,7 +391,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-19-183322-tls7w-81556c55aa8ae3c05e9504063427e849.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-20T10:13:57.702292",
-      "last_seen_at": "2026-11-30T11:57:25.482536",
+      "last_seen_at": "2026-11-30T16:01:29.055824",
       "pdf_sha256": null
     },
     {
@@ -413,7 +413,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/1d8aa928a37768f6de66c6ccc900336e.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.885719",
-      "last_seen_at": "2026-11-30T11:57:24.716831",
+      "last_seen_at": "2026-11-30T16:01:28.329560",
       "pdf_sha256": null
     },
     {
@@ -435,7 +435,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/d4e8f158590c175f2266db43a0a1129a.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.889430",
-      "last_seen_at": "2026-11-30T11:57:24.717721",
+      "last_seen_at": "2026-11-30T16:01:28.330674",
       "pdf_sha256": null
     },
     {
@@ -457,7 +457,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-23-114929-y7jkv-d7d05740c5a97946bac34d875f4952f3.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.892660",
-      "last_seen_at": "2026-11-30T11:57:24.715905",
+      "last_seen_at": "2026-11-30T16:01:28.328395",
       "pdf_sha256": null
     },
     {
@@ -479,7 +479,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-18-184307-cfwve-77489d7cbc653b5f7e7085e218bec5f4.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.200565",
-      "last_seen_at": "2026-11-30T11:57:24.707680",
+      "last_seen_at": "2026-11-30T16:01:28.323789",
       "pdf_sha256": null
     },
     {
@@ -501,7 +501,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/b985aabddbec5c2c9a4ee88b7a0498ad.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.710186",
-      "last_seen_at": "2026-11-30T11:57:24.710188",
+      "last_seen_at": "2026-11-30T16:01:28.324922",
       "pdf_sha256": null
     },
     {
@@ -523,7 +523,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-27-150126-5rbc6-b985aabddbec5c2c9a4ee88b7a0498ad.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.715025",
-      "last_seen_at": "2026-11-30T11:57:24.715027",
+      "last_seen_at": "2026-11-30T16:01:28.327238",
       "pdf_sha256": null
     },
     {
@@ -545,7 +545,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/fea6c06457eaf57c3b763a92d1ac08bc.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-18T10:24:56.583237",
-      "last_seen_at": "2026-11-30T11:57:24.706778",
+      "last_seen_at": "2026-11-30T16:01:28.322621",
       "pdf_sha256": null
     },
     {
@@ -567,7 +567,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-20-155239-6szrb-77489d7cbc653b5f7e7085e218bec5f4.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.879863",
-      "last_seen_at": "2026-11-30T11:57:24.705879",
+      "last_seen_at": "2026-11-30T16:01:28.321511",
       "pdf_sha256": null
     },
     {
@@ -589,7 +589,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-27-180306-02qg8-2eb62e4721ec9e978eea4f9739ebb4af.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.703316",
-      "last_seen_at": "2026-11-30T11:57:24.703317",
+      "last_seen_at": "2026-11-30T16:01:28.319252",
       "pdf_sha256": null
     },
     {
@@ -611,7 +611,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-27-183241-z8pek-2eb62e4721ec9e978eea4f9739ebb4af.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.705043",
-      "last_seen_at": "2026-11-30T11:57:24.705044",
+      "last_seen_at": "2026-11-30T16:01:28.320387",
       "pdf_sha256": null
     },
     {
@@ -633,7 +633,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/e6a38400d6ed5e8756f475938a71da48.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.699540",
-      "last_seen_at": "2026-11-30T11:57:24.699541",
+      "last_seen_at": "2026-11-30T16:01:28.316833",
       "pdf_sha256": null
     },
     {
@@ -655,7 +655,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/7470782af26cecbd630a9e9eb7dc9043.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.701548",
-      "last_seen_at": "2026-11-30T11:57:24.701549",
+      "last_seen_at": "2026-11-30T16:01:28.318084",
       "pdf_sha256": null
     },
     {
@@ -677,7 +677,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/8379421e37b17be28f426a5dbd8f98c5.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-17T21:08:33.926264",
-      "last_seen_at": "2026-11-30T11:57:24.694097",
+      "last_seen_at": "2026-11-30T16:01:28.313294",
       "pdf_sha256": null
     },
     {
@@ -699,7 +699,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-20-135112-2sipa-8379421e37b17be28f426a5dbd8f98c5.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-20T10:13:57.697750",
-      "last_seen_at": "2026-11-30T11:57:24.695039",
+      "last_seen_at": "2026-11-30T16:01:28.314470",
       "pdf_sha256": null
     },
     {
@@ -721,7 +721,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/ecbf5dc4fff42218321401de4937e4e2.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.697282",
-      "last_seen_at": "2026-11-30T11:57:24.697283",
+      "last_seen_at": "2026-11-30T16:01:28.315619",
       "pdf_sha256": null
     },
     {
@@ -743,7 +743,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/3fd6e759577f0c400d6a2a546253c925.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.693191",
-      "last_seen_at": "2026-11-30T11:57:24.693192",
+      "last_seen_at": "2026-11-30T16:01:28.312119",
       "pdf_sha256": null
     },
     {
@@ -765,7 +765,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/593daaceba7cb944ef4d872ebf2e7a11.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-23T10:57:10.873244",
-      "last_seen_at": "2026-11-30T11:57:24.687541",
+      "last_seen_at": "2026-11-30T16:01:28.309640",
       "pdf_sha256": null
     },
     {
@@ -787,7 +787,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/84884f3eee706c8dc9b7e180b88fc258.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.690336",
-      "last_seen_at": "2026-11-30T11:57:24.690337",
+      "last_seen_at": "2026-11-30T16:01:28.310901",
       "pdf_sha256": null
     },
     {
@@ -809,7 +809,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/162177d574bc532ea91c807172cff725.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-30T11:57:24.686057",
-      "last_seen_at": "2026-11-30T11:57:24.686059",
+      "last_seen_at": "2026-11-30T16:01:28.307043",
       "pdf_sha256": null
     },
     {
@@ -831,7 +831,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/d66cb096eb2dd0e1e616bfa7a7995ee6.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-13T09:47:44.828774",
-      "last_seen_at": "2026-11-30T11:57:26.191318",
+      "last_seen_at": "2026-11-30T16:01:29.787266",
       "pdf_sha256": null
     },
     {
@@ -853,7 +853,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/b4d7c7fa9728d58bde6c509667aac83a.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-16T09:57:27.178260",
-      "last_seen_at": "2026-11-30T11:57:26.188676",
+      "last_seen_at": "2026-11-30T16:01:29.783748",
       "pdf_sha256": null
     },
     {
@@ -875,7 +875,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/9431afefb79481c35bbe39bbca85e8b9.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-16T09:57:27.181563",
-      "last_seen_at": "2026-11-30T11:57:26.189605",
+      "last_seen_at": "2026-11-30T16:01:29.784883",
       "pdf_sha256": null
     },
     {
@@ -897,7 +897,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/f35454ba5c8b8ecfba8cd9689ec4e95d.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-16T09:57:27.184751",
-      "last_seen_at": "2026-11-30T11:57:26.190482",
+      "last_seen_at": "2026-11-30T16:01:29.786023",
       "pdf_sha256": null
     },
     {
@@ -919,7 +919,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/dd30c1762593c341a64312ad6b69d320.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-04T09:32:52.723423",
-      "last_seen_at": "2026-11-30T11:57:26.192205",
+      "last_seen_at": "2026-11-30T16:01:29.788413",
       "pdf_sha256": null
     },
     {
@@ -941,7 +941,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/bba0dcf0c3d062d8226789d8b9aa0360.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-18T20:45:28.761272",
-      "last_seen_at": "2026-11-30T11:57:26.193071",
+      "last_seen_at": "2026-11-30T16:01:29.789515",
       "pdf_sha256": null
     },
     {
@@ -963,7 +963,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/ce7d13855b6e501a2ebae582b17a1c42.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-19T10:32:28.219858",
-      "last_seen_at": "2026-11-30T11:57:26.193924",
+      "last_seen_at": "2026-11-30T16:01:29.790673",
       "pdf_sha256": null
     },
     {
@@ -985,7 +985,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-10-134109-6ujal-77489d7cbc653b5f7e7085e218bec5f4.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-10T10:08:11.875132",
-      "last_seen_at": "2026-11-30T11:57:26.195618",
+      "last_seen_at": "2026-11-30T16:01:29.792898",
       "pdf_sha256": null
     },
     {
@@ -1007,7 +1007,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/eb8ec7798884f69047b8cf9f442fc791.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-10T10:08:11.879493",
-      "last_seen_at": "2026-11-30T11:57:26.194784",
+      "last_seen_at": "2026-11-30T16:01:29.791808",
       "pdf_sha256": null
     },
     {
@@ -1029,7 +1029,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/1136614b68b5ff415bcb9eb8353d16ac.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-12T09:59:12.754242",
-      "last_seen_at": "2026-11-30T11:57:26.197249",
+      "last_seen_at": "2026-11-30T16:01:29.795150",
       "pdf_sha256": null
     },
     {
@@ -1051,7 +1051,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-11-132119-gqe54-af14b6c8924cb194a7516f7bc6850b73.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-12T09:59:12.760575",
-      "last_seen_at": "2026-11-30T11:57:26.198100",
+      "last_seen_at": "2026-11-30T16:01:29.796259",
       "pdf_sha256": null
     },
     {
@@ -1073,7 +1073,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/fbdf2ccf8e855287a7f97d05866d6422.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-09T09:58:42.188599",
-      "last_seen_at": "2026-11-30T11:57:26.199913",
+      "last_seen_at": "2026-11-30T16:01:29.798493",
       "pdf_sha256": null
     },
     {
@@ -1095,7 +1095,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/7edf02c1b071d96a18dfe80b5ddaf2be.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-17T10:53:37.214547",
-      "last_seen_at": "2026-11-30T11:57:26.200783",
+      "last_seen_at": "2026-11-30T16:01:29.799591",
       "pdf_sha256": null
     },
     {
@@ -1117,7 +1117,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/1b6d341c22f316ab6efd22941a9f749b.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-09T09:58:42.191019",
-      "last_seen_at": "2026-11-30T11:57:26.201621",
+      "last_seen_at": "2026-11-30T16:01:29.800909",
       "pdf_sha256": null
     },
     {
@@ -1139,7 +1139,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/07a5bbbe6a08368b9d372886d51c568c.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans?page=3",
       "first_seen_at": "2026-11-30T11:57:26.203741",
-      "last_seen_at": "2026-11-30T11:57:26.203743",
+      "last_seen_at": "2026-11-30T16:01:29.802166",
       "pdf_sha256": null
     },
     {
@@ -1161,7 +1161,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/efe66d7c3ed0f644f804bd673c6c5fc2.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-09T09:58:42.193327",
-      "last_seen_at": "2026-11-30T11:57:26.205514",
+      "last_seen_at": "2026-11-30T16:01:29.804397",
       "pdf_sha256": null
     },
     {
@@ -1183,7 +1183,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/2026-11-10-150918-cpw7j-77489d7cbc653b5f7e7085e218bec5f4.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-12T09:59:12.767263",
-      "last_seen_at": "2026-11-30T11:57:26.204642",
+      "last_seen_at": "2026-11-30T16:01:29.803289",
       "pdf_sha256": null
     },
     {
@@ -1205,7 +1205,7 @@
       "form_g_url": "https://ibbi.gov.in//uploads/resolution_plan/bf3e0c8b68ea1f7a44ed0b59195de52f.pdf",
       "listing_url": "https://ibbi.gov.in/resolution-plans",
       "first_seen_at": "2026-11-13T09:47:44.837162",
-      "last_seen_at": "2026-11-30T11:57:26.907084",
+      "last_seen_at": "2026-11-30T16:01:30.545409",
       "pdf_sha256": null
     }
   ]
