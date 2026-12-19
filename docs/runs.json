@@ -1,5 +1,17 @@
 [
   {
+    "started_at": "2026-12-19T17:13:22.073944",
+    "finished_at": "2026-12-19T17:16:13.080534",
+    "status": "success",
+    "pages_fetched": 204,
+    "rows_seen": 4080,
+    "new_notices": 0,
+    "existing_notices": 451,
+    "errors": 0,
+    "error_summary": null,
+    "total_records_reported": 4080
+  },
+  {
     "started_at": "2026-12-19T08:13:30.068503",
     "finished_at": "2026-12-19T08:15:57.164592",
     "status": "success",
@@ -1186,17 +1198,5 @@
     "errors": 0,
     "error_summary": null,
     "total_records_reported": 3919
-  },
-  {
-    "started_at": "2026-11-02T09:42:14.690920",
-    "finished_at": "2026-11-02T09:44:53.865001",
-    "status": "success",
-    "pages_fetched": 196,
-    "rows_seen": 3908,
-    "new_notices": 0,
-    "existing_notices": 405,
-    "errors": 0,
-    "error_summary": null,
-    "total_records_reported": 3908
   }
 ]
